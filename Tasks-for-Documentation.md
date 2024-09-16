@@ -11,3 +11,9 @@ Alvee Tasks:
 * Whats Kubernetes
 * Why choose Docker over Kubernetes
 * How Setup WSL on Windows
+
+
+BOTH: 
+* Ensure we have issues logged
+* Ensure we have tasks updated in WIKI
+
