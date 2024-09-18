@@ -4,6 +4,7 @@ Dhanesh Tasks:
 * How to setup Docker on MACOS
 * Whats a Kernel
 * Write out github collaboration steps
+* Write out Docker setup 
 
 
 Alvee Tasks:
@@ -13,6 +14,9 @@ Alvee Tasks:
 * How Setup WSL on Windows
 * What's Docker
 * What's Virtualization
+* Whats containerization & container
+* Whats a thread
+* Whats vertical & horizontal scaling 
 
 
 BOTH: 
