@@ -11,6 +11,8 @@ Alvee Tasks:
 * Whats Kubernetes
 * Why choose Docker over Kubernetes
 * How Setup WSL on Windows
+* What's Docker
+* What's Virtualization
 
 
 BOTH: 
