@@ -1,4 +1,4 @@
-_User Login:_
+**_User Login:_**
 
 _Initiatives:_
 * Let users access their own personalized content and accounts
@@ -36,7 +36,7 @@ _Acceptance Criteria:_
 * Upon login, the user should be able to view desired content belonging to their account
 
 
-_User Registration:_
+**_User Registration:_**
 
 _Initiatives:_
 * Let users create & have their own accounts and means to access personalized content.
