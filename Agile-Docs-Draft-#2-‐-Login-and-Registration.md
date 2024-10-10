@@ -53,12 +53,12 @@ Epics:
 
 Acceptance Criteria:
 
-* Users should be able to type and submit custom but unique credentials to the database for registration .
-* There needs to be a check for an existing user. If user exists, user cannot create the account. If user doesn’t exist, they can create the account. Query the database for this
+* Users should be able to type in the registration form fields and submit custom but unique credentials to the database for registration.
+* There needs to be a check for an existing user. If user exists, user cannot create the account. If user doesn’t exist, they can create the account. Query the database for this. 
 
 Stories: (Persona + need + purpose)
 
-* “As Max, I need an account so that I can access, manage, and save content”
+* “As Max, I need to create an account by entering and submitting my information on a form so that I can access, manage, and save content with a login later.”
 * “As Carly, I need a personalized directory so that I can have control of whatever i come across”
 
 Acceptance Criteria:
