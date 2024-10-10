@@ -39,7 +39,7 @@ User Registration:
 
 Initiatives:
 
-* Let users create & have their own accounts to access personalized content, uniquely identify themselves, & become part of the system as an authorized user.
+* Let users create & have their own accounts to access personalized content, uniquely identify themselves, & become part of the system as an authorized user to enjoy the benefits of membership
 
 Acceptance Criteria:
 
