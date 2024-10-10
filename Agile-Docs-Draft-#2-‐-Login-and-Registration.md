@@ -19,9 +19,9 @@ Epics:
 
 Acceptance Criteria:
 
-* There needs to be an accessible form for login processes
+* There needs to be an accessible form for login processes; have something like a link to the login form page. 
 * The credentials submitted need to match the credentials logged in a database from registration in order to authenticate the user. Check the database to verify
-* There needs to be a button/link option to reset forgotten credentials by filling out another form for authentication
+* There needs to be a button/link option that redirects to another form to reset forgotten credentials through authentication
 
 Stories: (Persona + need + purpose)
 
@@ -32,7 +32,6 @@ Stories: (Persona + need + purpose)
 Acceptance Criteria:
 
 * In the user interface, there needs to be a page or section or place that enables the user to login
-* User should be able to easily find/navigate to that login place
 * There should be fields for the user to enter valid credentials to login
 * Upon login, the user should be able to view desired content belonging to their account
 
