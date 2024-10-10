@@ -43,7 +43,7 @@ Initiatives:
 
 Acceptance Criteria:
 
-* Upon registration, user should have access to the system and its unique content presented on screen.
+* Upon registration, user should have the ability to login using such credentials and access unique content presented on screen.
 * There should be an indication that the user was successfully registered and part of the system. Such as a popup message upon successful registration
 
 Epics:
