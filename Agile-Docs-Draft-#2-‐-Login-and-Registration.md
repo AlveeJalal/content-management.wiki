@@ -39,9 +39,7 @@ User Registration:
 
 Initiatives:
 
-* Let users create & have their own accounts and means to access personalized content.
-* There should be a means where people can become part of the system as an authorized user.
-* Need to ensure users can uniquely identify themselves and use the system.
+* Let users create & have their own accounts to access personalized content, uniquely identify themselves, & become part of the system as an authorized user.
 
 Acceptance Criteria:
 
