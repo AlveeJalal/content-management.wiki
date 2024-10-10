@@ -5,6 +5,7 @@ Initiatives:
 * Let users access their own personalized content and accounts
 * Give people a means to return to a task they were working on.
 * Keep users connected to the platform
+
 Acceptance Criteria:
 
 * Is the content that shows up after login the same as the previous session? If the user logged in before, do we see a session in progress with content already when they login again?
