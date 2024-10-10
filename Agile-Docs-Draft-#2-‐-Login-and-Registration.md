@@ -11,11 +11,13 @@ Acceptance Criteria:
 * Is the content that shows up after login the same as the previous session? If the user logged in before, do we see a session in progress with content already when they login again?
 * Is the user able to access and modify their own personalized content after login?
 * User should be able to access only their account and nobody else’s and have an indication of that with an appropriate username shown after login.
+
 Epics:
 
 * Create a login form/page that will let users access content anytime
 * Validate credentials and grant access upon matching credentials
 * Let users reset forgotten credentials with authentication.
+
 Acceptance Criteria:
 
 * There needs to be an accessible form for login processes
