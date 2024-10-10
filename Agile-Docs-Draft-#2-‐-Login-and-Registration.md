@@ -2,9 +2,8 @@ User Login:
 
 Initiatives:
 
-* Let users access their own personalized content and accounts
-* Give people a means to return to a task they were working on.
-* Keep users connected to the platform
+* Our initiative is to let users access their own personalized content and accounts, to ultimately keep them connected to the platform and returning. 
+
 
 Acceptance Criteria:
 
