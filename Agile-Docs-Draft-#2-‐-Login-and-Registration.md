@@ -8,8 +8,8 @@ Initiatives:
 Acceptance Criteria:
 
 * Is the content that shows up after login the same as the previous session? If the user logged in before, do we see a session in progress with content already when they login again?
-* Is the user able to access and modify their own personalized content after login?
-* User should be able to access only their account and nobody else’s and have an indication of that with an appropriate username shown after login.
+* Is the user able to access and modify their own personalized content on the screen after entering credentials and hitting the login button?
+* User should be able to access only their account and nobody else’s and have an indication of a successful login with an appropriate username displayed on the top left or right after login.
 
 Epics:
 
