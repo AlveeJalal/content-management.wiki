@@ -25,9 +25,9 @@ Acceptance Criteria:
 
 Stories: (Persona + need + purpose)
 
-* “As George, I need to access my account so that I can view, manage, and save content”
+* “As George, I need to access my account by logging in credentials on a form so that I can view, manage, and save content”
 * “As Sam, I need to return to my activity at another time so that I can incrementally complete my task”
-* “As Bob, I want to be able to recover my account so that I can keep my data secure”
+* “As Bob, I want to be able to recover my account through authentication by submitting a request in a form so that I can keep my data secure”
 
 Acceptance Criteria:
 
