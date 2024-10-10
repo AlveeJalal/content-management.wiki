@@ -31,9 +31,9 @@ Stories: (Persona + need + purpose)
 
 Acceptance Criteria:
 
-* In the user interface, there needs to be a page or section or place that enables the user to login
-* There should be fields for the user to enter valid credentials to login
-* Upon login, the user should be able to view desired content belonging to their account
+* In the user interface, there needs to be a page/redirect or section or place that enables the user to login labeled something like "login" or "login page"
+* There should be input fields for the user to enter valid credentials(username & password) to login
+* Upon login, the user should be able to view desired content belonging to their account on screen after a successful redirect. 
 
 User Registration:
 
