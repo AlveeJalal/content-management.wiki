@@ -59,11 +59,11 @@ Acceptance Criteria:
 Stories: (Persona + need + purpose)
 
 * “As Max, I need to create an account by entering and submitting my information on a form so that I can access, manage, and save content with a login later.”
-* “As Carly, I need a personalized directory so that I can have control of whatever i come across”
+* “As Carly, I need access to a personalized directory through creating an account so that I can have control of whatever i come across”
 
 Acceptance Criteria:
 
-* In the user interface, there should be a page or section or place that enables the user to register an account
-* User should be able to easily find/navigate to that register place
-* There should be fields for the user to enter data to register
+* In the user interface, there should be a page or section or place  labeled something along the lines of "Register", "Register Account", etc. that enables the user to register an account
+* User should be able to easily find/navigate to that register place with a hyperlink or by scrolling and finding it.
+* There should be fields for the user, along with a submit button to enter data to register 
 * Upon submitting registration form, user should be able to then login right after and access what is desired with a valid account
